@@ -15,8 +15,8 @@ return new class extends Migration
             $table->string('title');
             $table->text('description')->nullable();
             $table->string('cover_image')->nullable();
-            $table->timestamp('starts_at');
-            $table->timestamp('ends_at');
+            $table->timestamp('starts_at')->nullable();
+            $table->timestamp('ends_at')->nullable();
             $table->enum('status', ['draft', 'scheduled', 'active', 'ended'])->default('draft');
             $table->boolean('is_exclusive')->default(false);
             $table->json('meta')->nullable();
